@@ -187,6 +187,8 @@
 
   <!-- Glitter Cursor Effect -->
   <script>
+  const colors = ['#fbbf24', '#ffffff', '#facc15', '#fde68a'];
+
   document.addEventListener('mousemove', function(e) {
       let sparkle = document.createElement('span');
       sparkle.className = 'sparkle';
@@ -194,9 +196,9 @@
       sparkle.style.top = e.pageY + 'px';
       sparkle.style.background = colors[Math.floor(Math.random() * colors.length)];
       document.body.appendChild(sparkle);
+
       setTimeout(() => sparkle.remove(), 800);
   });
-  const colors = ['#fbbf24', '#ffffff', '#facc15', '#fde68a'];
   </script>
 </body>
 </html>
